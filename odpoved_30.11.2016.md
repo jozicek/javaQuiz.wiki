@@ -22,6 +22,6 @@ public class Hadanka_30_11_2016 {
   }
 ```
 
-1.   **String impl**
+spravna odpoved :   **String impl**
 
 
